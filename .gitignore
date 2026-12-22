@@ -1,0 +1,13 @@
+# Unreal Engine
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Packaged/
+.vs/
+*.sln
+*.VC.db
+# Headless tests
+Tests/Headless/build/
+# Python
+__pycache__/
